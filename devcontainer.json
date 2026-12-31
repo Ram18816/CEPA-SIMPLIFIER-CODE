@@ -1,0 +1,9 @@
+{
+  "name": "India-Oman CEPA Tariff Assistant",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements.txt pytest",
+  "postAttachCommand": "NO_BROWSER=1 python app.py",
+  "forwardPorts": [5000],
+  "portsAttributes": { "5000": { "label": "CEPA app", "onAutoForward": "openBrowser" } },
+  "containerEnv": { "NO_BROWSER": "1" }
+}
