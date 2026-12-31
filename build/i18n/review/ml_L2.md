@@ -1,0 +1,21 @@
+# Malayalam (ml) - Review level 2 (accuracy, back-translation)
+
+Entries checked: 678 (ui 189, roo_kb 9, chapters 97, svc 281, products 102).
+Entries changed: 12. Products: no empty entries found (the 8 new keys were already filled); all 102 reviewed, no changes needed.
+
+Automatic check after edits: `python3 build/i18n/check_translations.py ml` -> 0 problems.
+
+| Section | Key / English (60 chars) | Before | After | Reason |
+|---|---|---|---|---|
+| ui | glide_na | ഈ ലൈനിന്റെ ഡ്യൂട്ടി ഒരു ശതമാനം മാത്രമല്ല; ഷെഡ്യൂൾ കാണുക. | ഈ ലൈനിന്റെ ഡ്യൂട്ടി ഒരൊറ്റ ശതമാന നിരക്കല്ല; ഷെഡ്യൂൾ കാണുക. | 'ഒരു ശതമാനം മാത്രമല്ല' read as 'not only one percent'; source means not a single percentage rate |
+| ui | a_svc_note | സേവന പ്രതിബദ്ധതകൾ കുറഞ്ഞ തുറന്ന സമീപനം നിശ്ചയിക്കുന്നു; ലൈസൻസിംഗും പ്രാദേശിക നിയമങ്ങളും ഇപ്പോഴും ബാധകമാണ്. | സേവന പ്രതിബദ്ധതകൾ ഏറ്റവും കുറഞ്ഞ തോതിലുള്ള വിപണി തുറക്കൽ ഉറപ്പാക്കുന്നു; ലൈസൻസിംഗും പ്രാദേശിക നിയമങ്ങളും ഇപ്പോഴും ബാധകമാണ്. | 'കുറഞ്ഞ തുറന്ന സമീപനം' read as 'a less open approach'; source = guaranteed minimum level of openness |
+| roo_kb | PSR codes (Annex 3B) | WO = പൂർണ്ണമായും ലഭിച്ചത്; CC = ചാപ്റ്റർ മാറ്റം (2 അക്കം); CTH = ഹെഡിംഗ് മാറ്റം (4 അക്കം); CTSH = സബ്-ഹെഡിംഗ് മാറ്റം (6 അക്കം); VA x% = കുറഞ്ഞ മൂല്യവർദ്ധന; ഇരുമ്പിനും സ്റ്റീലിനും 7206–7229 'മെൽറ്റ് ആൻഡ് പോർ' (Melt and pour). | WO = പൂർണ്ണമായും ലഭിച്ചത്; CC = ചാപ്റ്റർ മാറ്റം (2 അക്കം); CTH = ഹെഡിംഗ് മാറ്റം (4 അക്കം); CTSH = സബ്-ഹെഡിംഗ് മാറ്റം (6 അക്കം); VA x% = കുറഞ്ഞ മൂല്യവർദ്ധന; ഇരുമ്പ്, സ്റ്റീൽ (7206–7229)-ന് 'മെൽറ്റ് ആൻഡ് പോർ' (Melt and pour). | Clarify that 7206–7229 are the iron/steel headings the rule applies to |
+| chapters | 13 | പശകൾ, റെസിനുകൾ, സസ്യസത്തുകൾ | ഗമ്മുകൾ, റെസിനുകൾ, സസ്യസത്തുകൾ | 'പശകൾ' means glues (same word as Ch. 35); Ch. 13 is natural gums |
+| chapters | 17 | പഞ്ചസാരയും മധുരപലഹാരങ്ങളും | പഞ്ചസാരയും പഞ്ചസാര മിഠായികളും | 'മധുരപലഹാരങ്ങൾ' = sweets/snacks in general; source is sugar confectionery |
+| chapters | 63 | മറ്റ് ടെക്സ്റ്റൈൽ ഉൽപ്പന്നങ്ങളും പഴയ വസ്ത്രങ്ങളും | മറ്റ് ടെക്സ്റ്റൈൽ ഉൽപ്പന്നങ്ങളും ഉപയോഗിച്ച വസ്ത്രങ്ങളും | 'പഴയ' = old; customs term is used (worn) clothing |
+| svc | Foreign channels and print media must seek advertising throu | വിദേശ ചാനലുകളും അച്ചടി മാധ്യമങ്ങളും ഇന്ത്യൻ സ്ഥാപനങ്ങൾ വഴി പരസ്യം സ്വീകരിക്കണം | വിദേശ ചാനലുകളും അച്ചടി മാധ്യമങ്ങളും ഇന്ത്യൻ സ്ഥാപനങ്ങൾ വഴി പരസ്യങ്ങൾ തേടണം | 'സ്വീകരിക്കണം' = must accept; source = must seek/solicit advertising via Indian entities |
+| svc | Unbound (technical feasibility) | പ്രതിബദ്ധതയില്ല (സാങ്കേതിക സാധ്യത) | പ്രതിബദ്ധതയില്ല (സാങ്കേതികമായി പ്രായോഗികമല്ലാത്തതിനാൽ) | 'സാങ്കേതിക സാധ്യത' suggested it is feasible; schedule note means unbound due to lack of technical feasibility |
+| svc | None, subject to approval for programmes leading to recognis | പരിമിതിയില്ല, അംഗീകൃത ബിരുദങ്ങൾ/ഡിപ്ലോമകൾ നൽകുന്ന പ്രോഗ്രാമുകൾക്ക് അനുമതിക്ക് വിധേയമായി | പരിമിതിയില്ല, എന്നാൽ അംഗീകൃത ബിരുദങ്ങൾ/ഡിപ്ലോമകളിലേക്ക് നയിക്കുന്ന പ്രോഗ്രാമുകൾക്ക് അനുമതി വേണം | Previous wording was ungrammatical and blurred which programmes need approval |
+| svc | None, but fees may be fixed by an appropriate authority (no  | പരിമിതിയില്ല, എന്നാൽ ഉചിതമായ അധികാരികൾക്ക് ഫീസ് നിശ്ചയിക്കാം (ക്യാപിറ്റേഷൻ ഫീസോ ലാഭക്കൊതിയോ പാടില്ല); സംസ്ഥാന ചട്ടങ്ങൾ ബാധകം | പരിമിതിയില്ല, എന്നാൽ ഉചിതമായ അധികാരികൾക്ക് ഫീസ് നിശ്ചയിക്കാം (ക്യാപിറ്റേഷൻ ഫീസോ അമിതലാഭമെടുക്കലോ പാടില്ല); സംസ്ഥാന ചട്ടങ്ങൾ ബാധകം | 'ലാഭക്കൊതി' = greed (a trait); profiteering = taking excessive profit |
+| svc | Applications, including renewals, must be processed expediti | പുതുക്കലുകൾ ഉൾപ്പെടെയുള്ള അപേക്ഷകൾ വേഗത്തിൽ പ്രോസസ്സ് ചെയ്യണം; നഷ്ടപ്പെട്ട വിവരങ്ങളെക്കുറിച്ചും ഫലത്തെക്കുറിച്ചും അപേക്ഷകരെ അനാവശ്യ കാലതാമസമില്ലാതെ അറിയിക്കണം (Art. 3). | പുതുക്കലുകൾ ഉൾപ്പെടെയുള്ള അപേക്ഷകൾ വേഗത്തിൽ പ്രോസസ്സ് ചെയ്യണം; അപേക്ഷയിൽ വിട്ടുപോയ വിവരങ്ങളെക്കുറിച്ചും ഫലത്തെക്കുറിച്ചും അപേക്ഷകരെ അനാവശ്യ കാലതാമസമില്ലാതെ അറിയിക്കണം (Art. 3). | 'നഷ്ടപ്പെട്ട' = lost; source = information missing from the application |
+| svc | Subsidies may be limited to Indian suppliers; national-secur | സബ്സിഡികൾ ഇന്ത്യൻ ദാതാക്കൾക്ക് മാത്രമായി പരിമിതപ്പെടുത്താം; ദേശീയ സുരക്ഷാ നടപടികൾ സംരക്ഷിച്ചിരിക്കുന്നു. | സബ്സിഡികൾ ഇന്ത്യൻ ദാതാക്കൾക്ക് മാത്രമായി പരിമിതപ്പെടുത്താം; ദേശീയ സുരക്ഷാ നടപടികൾ സ്വീകരിക്കാനുള്ള അവകാശം നിലനിർത്തിയിരിക്കുന്നു. | 'സംരക്ഷിച്ചിരിക്കുന്നു' = protected; legal sense is right to take such measures is reserved |

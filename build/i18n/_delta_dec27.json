@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "sh_1": "India and Oman each made promises only for the sectors in their own list (Annex 8A for India, Annex 8B for Oman). If your sector is not in the list of the country you are going to, CEPA promises nothing extra.",
+  "sh_2": "In the schedule this is written \"None\": the country you are going to (Oman or India) will not add limits such as quotas, staff caps or ownership caps beyond what is written.",
+  "sh_3": "In the schedule this is written \"Unbound\": the country you are going to (Oman or India) keeps the freedom to restrict, and its own law of today decides.",
+  "sh_4": "In listed sectors, Indian businesses in Oman and Omani businesses in India are treated no worse than local businesses, except where a condition is written.",
+  "sh_5": "Licensing must be fair, objective and reasonable. India and Oman will consider recognising each other's degrees, experience and licences.",
+  "sh_6": "Payments for these services can move freely between India and Oman, except in a balance-of-payments crisis.",
+  "sh_7": "India and Oman must publish their visa and work-permit rules, handle applications quickly and keep fees reasonable. A social-security agreement between India and Oman is still to be negotiated.",
+  "sq_setup_oman": "Set up a company, branch or office in Oman",
+  "sq_setup_india": "Set up a company, branch or office in India",
+  "sq_remote_oman": "Serve clients in Oman from India (online, phone, email)",
+  "sq_remote_india": "Serve clients in India from Oman (online, phone, email)",
+  "sq_visit_oman": "Clients from Oman come to India for the service",
+  "sq_visit_india": "Clients from India come to Oman for the service",
+  "sq_staff_oman": "Send staff from India to work in Oman",
+  "sq_staff_india": "Send staff from Oman to work in India",
+  "svc_lead_oman": "Choose a sector to see, in plain words, what an Indian business can do in Oman and which Indian staff can travel to Oman to work.",
+  "svc_lead_india": "Choose a sector to see, in plain words, what an Omani business can do in India and which Omani staff can travel to India to work.",
+  "sv_see_below_oman": "See \"Who can travel to Oman\" below.",
+  "sv_see_below_india": "See \"Who can travel to India\" below.",
+  "sv_no_oman": "Not promised: Oman's own law decides",
+  "sv_no_india": "Not promised: India's own law decides"
+ },
+ "svc": {
+  "Indian business people, not based in Oman, visiting Oman for business talks or to prepare setting up a business in Oman (no direct sales to the public).": "Indian business people, not based in Oman, visiting Oman for business talks or to prepare setting up a business in Oman (no direct sales to the public).",
+  "Managers, executives and specialists moved from an Indian company to its branch or company in Oman; up to 50% of the Oman unit's staff, subject to Oman labour laws.": "Managers, executives and specialists moved from an Indian company to its branch or company in Oman; up to 50% of the Oman unit's staff, subject to Oman labour laws.",
+  "Employees of an Indian company that has no office in Oman but has a services contract with a business in Oman; they go to Oman to supply that service as professionals.": "Employees of an Indian company that has no office in Oman but has a services contract with a business in Oman; they go to Oman to supply that service as professionals.",
+  "Omani business people visiting India to negotiate service contracts or sales of goods (no direct sales to the public), and Omani investors, their managers, specialists or advisers setting up an investment in India. They must show their nationality and must not be paid from a source in India.": "Omani business people visiting India to negotiate service contracts or sales of goods (no direct sales to the public), and Omani investors, their managers, specialists or advisers setting up an investment in India. They must show their nationality and must not be paid from a source in India.",
+  "Managers, executives and specialists moved from an Omani company to its branch, subsidiary or affiliate in India.": "Managers, executives and specialists moved from an Omani company to its branch, subsidiary or affiliate in India.",
+  "Sectors where India lets Omani companies set up in India": "Sectors where India lets Omani companies set up in India",
+  "India's list has no category for Omani contract workers or independent professionals.": "India's list has no category for Omani contract workers or independent professionals.",
+  "Omani accounting professionals working in India also need professional indemnity insurance taken out in Oman.": "Omani accounting professionals working in India also need professional indemnity insurance taken out in Oman.",
+  "Indian companies may open a representative office in Oman in all sectors.": "Indian companies may open a representative office in Oman in all sectors.",
+  "In Oman, foreigners (including Indians) may own property only in designated tourist areas; service suppliers can get 50-year renewable leases.": "In Oman, foreigners (including Indians) may own property only in designated tourist areas; service suppliers can get 50-year renewable leases.",
+  "Indian companies may open a representative office in Oman in every listed sector.": "Indian companies may open a representative office in Oman in every listed sector.",
+  "Unbound (non-life: freight insurance can be bought from insurers outside India, such as in Oman, as the contract says)": "Unbound (non-life: freight insurance can be bought from insurers outside India, such as in Oman, as the contract says)"
+ },
+ "replaces": {
+  "Indian business people, not based in Oman, visiting Oman for business talks or to prepare setting up a business in Oman (no direct sales to the public).": "People not based in Oman visiting for business negotiations or preparatory work to set up a business (no direct sales).",
+  "Managers, executives and specialists moved from an Indian company to its branch or company in Oman; up to 50% of the Oman unit's staff, subject to Oman labour laws.": "Employees of the company's Oman presence; limited to 50% of its personnel, subject to Oman labour laws.",
+  "Employees of an Indian company that has no office in Oman but has a services contract with a business in Oman; they go to Oman to supply that service as professionals.": "Employees of an Indian company with no presence in Oman that has a services contract with a business in Oman, supplying the service as professionals.",
+  "Omani business people visiting India to negotiate service contracts or sales of goods (no direct sales to the public), and Omani investors, their managers, specialists or advisers setting up an investment in India. They must show their nationality and must not be paid from a source in India.": "Negotiating service contracts or sale of goods (no direct sales to the public), investors or their managers/specialists setting up an investment, and their advisers. Must show nationality and receive no pay from an Indian source.",
+  "Managers, executives and specialists moved from an Omani company to its branch, subsidiary or affiliate in India.": "Managers, executives and specialists transferred to a branch, subsidiary or affiliate in India.",
+  "Sectors where India lets Omani companies set up in India": "Sectors where Mode 3 (commercial presence) is committed",
+  "India's list has no category for Omani contract workers or independent professionals.": "No contractual service supplier or independent professional category in India's schedule.",
+  "Omani accounting professionals working in India also need professional indemnity insurance taken out in Oman.": "Accounting professionals also need professional indemnity insurance from the home country.",
+  "Indian companies may open a representative office in Oman in all sectors.": "Representative offices are allowed in all sectors.",
+  "In Oman, foreigners (including Indians) may own property only in designated tourist areas; service suppliers can get 50-year renewable leases.": "Foreigners may own real estate only in designated tourist areas; service suppliers get 50-year renewable leases.",
+  "Indian companies may open a representative office in Oman in every listed sector.": "Representative offices are allowed in every committed sector.",
+  "Unbound (non-life: freight insurance can be bought from insurers outside India, such as in Oman, as the contract says)": "Unbound (non-life: freight insurance can be bought abroad as per contract terms)"
+ }
+}

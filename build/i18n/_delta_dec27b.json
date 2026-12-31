@@ -1,0 +1,20 @@
+{
+ "ui": {
+  "va_over": "Imported materials cannot be worth more than the FOB value: check the two figures.",
+  "sfx_quota": "(within quota)",
+  "sfx_approval": "(after import approval)",
+  "sfx_2b": "(Annex 2B; check with Oman Customs)",
+  "mod_quota": "(within a tariff-rate quota; the normal duty applies above it)",
+  "mod_TRM": "Duty cut by {p}% over {n} years, after a {m}-year wait",
+  "mod_TRTO": "Duty cut to {p}% over {n} years",
+  "mod_TRTO1": "Duty cut to {p}%",
+  "mod_TRI": "Duty cut at once by {p}%",
+  "size_label": "Text size",
+  "size_s": "Smaller text",
+  "size_m": "Normal text",
+  "size_l": "Larger text",
+  "sections_label": "Sections",
+  "question_label": "Question"
+ },
+ "svc": {}
+}

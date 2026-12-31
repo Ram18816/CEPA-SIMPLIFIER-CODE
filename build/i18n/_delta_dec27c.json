@@ -1,0 +1,8 @@
+{
+ "ui": {
+  "mod_TEPM": "Duty phased to 0% over {n} years, with no cut in the first {m} years",
+  "mod_TRM": "Duty cut by {p}% in yearly steps over {n} years, with no cut in the first {m} years",
+  "mod_TRTO1": "Duty cut to at most {p}%"
+ },
+ "svc": {}
+}
