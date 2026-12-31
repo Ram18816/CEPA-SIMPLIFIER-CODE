@@ -1,0 +1,1031 @@
+{
+ "date": "27 Dec 2026",
+ "why": "Independent testing found India lines with the rate shown as \"See PDF\" or a blank treatment, three junk Oman lines made from chapter-note text, heading-only lines, missing duties and garbled rule descriptions. Each value below was re-read from the official PDF page given.",
+ "india_annex_2A": [
+  {
+   "hs8": "08041010",
+   "before": {
+    "desc": "Fresh",
+    "mfn": "See PDF",
+    "modality": "TRQ of upto 2000 tonnes",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Fresh",
+    "mfn": "30",
+    "modality": "TEI with TRQ of upto 2000 tonnes",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "source": "Annex 2A p.34"
+  },
+  {
+   "hs8": "08041090",
+   "before": {
+    "desc": "Other",
+    "mfn": "See PDF",
+    "modality": "TRQ of upto 2000 tonnes",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "30",
+    "modality": "TEI with TRQ of upto 2000 tonnes",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "source": "Annex 2A p.34"
+  },
+  {
+   "hs8": "25151210",
+   "before": {
+    "desc": "Blocks maximum import quota of 100 KTA",
+    "mfn": "40",
+    "modality": "TR to 25 %, MIP of USD 25 per sq mtr",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "after": {
+    "desc": "Blocks",
+    "mfn": "40",
+    "modality": "TR to 25% with MIP of USD 150 per MT and maximum import quota of 100 KTA",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.76"
+  },
+  {
+   "hs8": "25151220",
+   "before": {
+    "desc": "Slabs 40 and maximum import quota of 1.5 mn sq",
+    "mfn": "See PDF",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Slabs",
+    "mfn": "40",
+    "modality": "TR to 25% with MIP of USD 25 per sq mtr and maximum import quota of 1.5 mn sq mtr per annum",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.76"
+  },
+  {
+   "hs8": "27090010",
+   "before": {
+    "desc": "Crude petroleum Oil",
+    "mfn": "See PDF",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "after": {
+    "desc": "Crude petroleum Oil",
+    "mfn": "Re. 1 per tonne",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "source": "Annex 2A p.85"
+  },
+  {
+   "hs8": "29053100",
+   "before": {
+    "desc": "Ethylene Glycol(Ethanediol)",
+    "mfn": "5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Ethylene Glycol(Ethanediol)",
+    "mfn": "5",
+    "modality": "TR of 50% over 5 years (TRQ of 150 KTA)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.108"
+  },
+  {
+   "hs8": "39011010",
+   "before": {
+    "desc": "7.5 of 150 KTA for 7 TLs phased over 7 years",
+    "mfn": "See PDF",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Linear low density polyethylene (LLDPE), ethylene 95% or more",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.191"
+  },
+  {
+   "hs8": "39011020",
+   "before": {
+    "desc": "Low Density Polyethylene (Ldpe) 7.5 of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "mfn": "See PDF",
+    "modality": "TR of 50% over 5 years",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "after": {
+    "desc": "Low Density Polyethylene (Ldpe)",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.191"
+  },
+  {
+   "hs8": "39011090",
+   "before": {
+    "desc": "Other 7.5 of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "mfn": "See PDF",
+    "modality": "TR of 50% over 5 years",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.191"
+  },
+  {
+   "hs8": "39012000",
+   "before": {
+    "desc": "7.5 of 150 KTA for 7 TLs phased over 7 years",
+    "mfn": "See PDF",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Polyethylene having a specific gravity of 0.94 or more",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.191"
+  },
+  {
+   "hs8": "39014010",
+   "before": {
+    "desc": "7.5 of 150 KTA for 7 TLs phased over 7 years",
+    "mfn": "See PDF",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Linear low density polyethylene (LLDPE), ethylene less than 95%",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.192"
+  },
+  {
+   "hs8": "39014090",
+   "before": {
+    "desc": "Other 7.5 of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "mfn": "See PDF",
+    "modality": "TR of 50% over 5 years",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.192"
+  },
+  {
+   "hs8": "39019000",
+   "before": {
+    "desc": "Other 7.5 of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "mfn": "See PDF",
+    "modality": "TR of 50% over 5 years",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 150 KTA for 7 TLs phased over 7 years with 75 KT in Year 1)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.192"
+  },
+  {
+   "hs8": "39021000",
+   "before": {
+    "desc": "Polypropylene of 75 KTA for 3 TLs phased over 7 years) TR over 7 years (",
+    "mfn": "7.5",
+    "modality": "TRQ up to 125% of 3 FY",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Polypropylene",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years (Cumulative TRQ of 75 KTA for 3 TLs phased over 7 years)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.192"
+  },
+  {
+   "hs8": "39076190",
+   "before": {
+    "desc": "Other Primary Form",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other Primary Form",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (cumulative 10KT for 39076110, 39076190, 39076930 phased over 5 years)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.195"
+  },
+  {
+   "hs8": "39076930",
+   "before": {
+    "desc": "Pet Flake (Chip)",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Pet Flake (Chip)",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (cumulative 10KT for 39076110, 39076190, 39076930 phased over 5 years)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.195"
+  },
+  {
+   "hs8": "62012090",
+   "before": {
+    "desc": "Other",
+    "mfn": "See PDF",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "20% or Rs. 220 per piece, whichever is higher",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "source": "Annex 2A p.337"
+  },
+  {
+   "hs8": "62022090",
+   "before": {
+    "desc": "Other",
+    "mfn": "See PDF",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "20% or Rs. 220 per piece, whichever is higher",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "source": "Annex 2A p.337"
+  },
+  {
+   "hs8": "68022110",
+   "before": {
+    "desc": "Marble Blocks/Tiles",
+    "mfn": "40",
+    "modality": "TR to 25% in 3 years with TRQ",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Marble Blocks/Tiles",
+    "mfn": "40",
+    "modality": "TR to 25% in 3 years with TRQ (Cumulative TRQ of 1.5 mn sq.mtr for the three Tariff Lines)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.359"
+  },
+  {
+   "hs8": "68022120",
+   "before": {
+    "desc": "Marble Monumental Stone",
+    "mfn": "40",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Marble Monumental Stone",
+    "mfn": "40",
+    "modality": "TR to 25% in 3 years with TRQ (Cumulative TRQ of 1.5 mn sq.mtr for the three Tariff Lines)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.359"
+  },
+  {
+   "hs8": "68022190",
+   "before": {
+    "desc": "Other",
+    "mfn": "40",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "40",
+    "modality": "TR to 25% in 3 years with TRQ (Cumulative TRQ of 1.5 mn sq.mtr for the three Tariff Lines)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.359"
+  },
+  {
+   "hs8": "74081990",
+   "before": {
+    "desc": "Other <Br> Of Copper Alloys:",
+    "mfn": "5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other (of copper alloys)",
+    "mfn": "5",
+    "modality": "TEP over 5 years (TRQ of 150% of 3 years moving average volume)",
+    "india_cepa_type": "Phased elimination"
+   },
+   "source": "Annex 2A p.407"
+  },
+  {
+   "hs8": "85414900",
+   "before": {
+    "desc": "Other 40 (w.e.f 1.4.22)",
+    "mfn": "See PDF",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "40",
+    "modality": "TEI",
+    "india_cepa_type": "Immediate elimination"
+   },
+   "source": "Annex 2A p.501"
+  },
+  {
+   "hs8": "76011010",
+   "before": {
+    "desc": "Ingots 1 to 3, 115% of preceding 3 years",
+    "mfn": "7.5",
+    "modality": "TRQ utilization from Year 4 onwards)",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Ingots",
+    "mfn": "7.5",
+    "modality": "TEP over 10 years with TRQ (preceding 3-year moving average imports for Years 1 to 3, 115% of preceding 3 years TRQ utilization from Year 4 onwards)",
+    "india_cepa_type": "Phased elimination"
+   },
+   "source": "Annex 2A p.412"
+  },
+  {
+   "hs8": "76012010",
+   "before": {
+    "desc": "Ingots 1 to 3, 115% of preceding 3 years",
+    "mfn": "7.5",
+    "modality": "TRQ utilization from Year 4 onwards)",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Ingots",
+    "mfn": "7.5",
+    "modality": "TEP over 10 years with TRQ (preceding 3-year moving average imports for Years 1 to 3, 115% of preceding 3 years TRQ utilization from Year 4 onwards)",
+    "india_cepa_type": "Phased elimination"
+   },
+   "source": "Annex 2A p.412"
+  },
+  {
+   "hs8": "76012020",
+   "before": {
+    "desc": "Billets 1 to 3, 115% of preceding 3 years",
+    "mfn": "7.5",
+    "modality": "TRQ utilization from Year 4 onwards)",
+    "india_cepa_type": "Tariff rate quota"
+   },
+   "after": {
+    "desc": "Billets",
+    "mfn": "7.5",
+    "modality": "TEP over 10 years with TRQ (preceding 3-year moving average imports for Years 1 to 3, 115% of preceding 3 years TRQ utilization from Year 4 onwards)",
+    "india_cepa_type": "Phased elimination"
+   },
+   "source": "Annex 2A p.412"
+  },
+  {
+   "hs8": "90182000",
+   "before": {
+    "desc": "Apparatus <Br> Syringes, Needles,",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Syringes, with or without needles",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.585"
+  },
+  {
+   "hs8": "29181610",
+   "before": {
+    "desc": "Calcium Gluconate",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Calcium Gluconate",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.119"
+  },
+  {
+   "hs8": "29241100",
+   "before": {
+    "desc": "Meprobamate (Inn)",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Meprobamate (Inn)",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.127"
+  },
+  {
+   "hs8": "29333100",
+   "before": {
+    "desc": "Pyridine And Its Salts",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Pyridine And Its Salts",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.132"
+  },
+  {
+   "hs8": "29362290",
+   "before": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.137"
+  },
+  {
+   "hs8": "29375000",
+   "before": {
+    "desc": "Leukotrienes, Their Derivatives And",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Leukotrienes, Their Derivatives And",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.138"
+  },
+  {
+   "hs8": "29379011",
+   "before": {
+    "desc": "Epinethrine",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Epinethrine",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.138"
+  },
+  {
+   "hs8": "29411090",
+   "before": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.139"
+  },
+  {
+   "hs8": "29419060",
+   "before": {
+    "desc": "Norfloxacin & Its Salts",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Norfloxacin & Its Salts",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.140"
+  },
+  {
+   "hs8": "30021500",
+   "before": {
+    "desc": "Measured Doses Or In Forms Or",
+    "mfn": "10",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Measured Doses Or In Forms Or",
+    "mfn": "10",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.142"
+  },
+  {
+   "hs8": "30049055",
+   "before": {
+    "desc": "Acedapsone(Dadds),Solopsone And",
+    "mfn": "10",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Acedapsone(Dadds),Solopsone And",
+    "mfn": "10",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.148"
+  },
+  {
+   "hs8": "90189091",
+   "before": {
+    "desc": "Hilerial Or Venous Shunts",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Hilerial Or Venous Shunts",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.586"
+  },
+  {
+   "hs8": "90275090",
+   "before": {
+    "desc": "Other",
+    "mfn": "0",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "0",
+    "modality": "TR of 50% over 10 years (5 year moratorium)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.589"
+  },
+  {
+   "hs8": "38170019",
+   "before": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (3 year average import for CY 2018, 19, 21)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.187"
+  },
+  {
+   "hs8": "39031990",
+   "before": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (3 year average import for CY 2018, 19, 21)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.192"
+  },
+  {
+   "hs8": "39044000",
+   "before": {
+    "desc": "Other Vinyl Chloride Copolymers",
+    "mfn": "10",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other Vinyl Chloride Copolymers",
+    "mfn": "10",
+    "modality": "TR of 50% over 5 years with TRQ (3 year average import for CY 2018, 19, 21)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.193"
+  },
+  {
+   "hs8": "39046910",
+   "before": {
+    "desc": "Forms Mentioned In Note 6(B) To This",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Forms Mentioned In Note 6(B) To This",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (3 year average import for CY 2018, 19, 21)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.193"
+  },
+  {
+   "hs8": "39049090",
+   "before": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (3 year average import for CY 2018, 19, 21)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.193"
+  },
+  {
+   "hs8": "39095000",
+   "before": {
+    "desc": "Polyurethanes",
+    "mfn": "7.5",
+    "modality": "",
+    "india_cepa_type": "See PDF"
+   },
+   "after": {
+    "desc": "Polyurethanes",
+    "mfn": "7.5",
+    "modality": "TR of 50% over 5 years with TRQ (3 year average import for CY 2018, 19, 21)",
+    "india_cepa_type": "Tariff reduction"
+   },
+   "source": "Annex 2A p.196"
+  },
+  {
+   "hs8": "71171100",
+   "before": {
+    "desc": "Cuff-Links And Studs",
+    "mfn": "See PDF",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "after": {
+    "desc": "Cuff-Links And Studs",
+    "mfn": "20% or Rs. 400/kg, whichever is higher",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "source": "Annex 2A p.374"
+  },
+  {
+   "hs8": "71171910",
+   "before": {
+    "desc": "Bangles",
+    "mfn": "See PDF",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "after": {
+    "desc": "Bangles",
+    "mfn": "20% or Rs. 400/kg, whichever is higher",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "source": "Annex 2A p.374"
+  },
+  {
+   "hs8": "71171920",
+   "before": {
+    "desc": "German Silver Jewellery",
+    "mfn": "See PDF",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "after": {
+    "desc": "German Silver Jewellery",
+    "mfn": "20% or Rs. 400/kg, whichever is higher",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "source": "Annex 2A p.374"
+  },
+  {
+   "hs8": "71171990",
+   "before": {
+    "desc": "Other",
+    "mfn": "See PDF",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "20% or Rs. 400/kg, whichever is higher",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "source": "Annex 2A p.374"
+  },
+  {
+   "hs8": "71179010",
+   "before": {
+    "desc": "Pearls Or Imitation Or Synthetic",
+    "mfn": "See PDF",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "after": {
+    "desc": "Pearls Or Imitation Or Synthetic",
+    "mfn": "20% or Rs. 400/kg, whichever is higher",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "source": "Annex 2A p.374"
+  },
+  {
+   "hs8": "71179090",
+   "before": {
+    "desc": "Other",
+    "mfn": "See PDF",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "after": {
+    "desc": "Other",
+    "mfn": "20% or Rs. 400/kg, whichever is higher",
+    "modality": "EXC",
+    "india_cepa_type": "Excluded"
+   },
+   "source": "Annex 2A p.374"
+  },
+  {
+   "hs8": "40012200",
+   "before": {
+    "mfn": "25% or Rs.30/- per kg"
+   },
+   "after": {
+    "mfn": "25% or Rs.30/- per kg, whichever is lower"
+   },
+   "source": "Annex 2A p.210"
+  },
+  {
+   "hs8": "55132300",
+   "before": {
+    "mfn": "20.0% or Rs. 125 Other Woven Fabrics Of Polyester per kg. or Rs. 25"
+   },
+   "after": {
+    "mfn": "20% or Rs. 125 per kg. or Rs. 25 per sq.mtr., whichever is highest"
+   },
+   "source": "Annex 2A p.304"
+  },
+  {
+   "hs8": "55142100",
+   "before": {
+    "mfn": "20.0% or Rs. 100 Of Polyester Staple Fibres, Plain per kg. or Rs. 30"
+   },
+   "after": {
+    "mfn": "20% or Rs. 100 per kg. or Rs. 30 per sq.mtr., whichever is highest"
+   },
+   "source": "Annex 2A p.305"
+  },
+  {
+   "hs8": "55142300",
+   "before": {
+    "mfn": "20.0% or Rs. 114 per kg.,"
+   },
+   "after": {
+    "mfn": "20% or Rs. 114 per kg., whichever is higher"
+   },
+   "source": "Annex 2A p.305"
+  },
+  {
+   "hs8": "55143013",
+   "before": {
+    "mfn": "20.0% or Rs. 180 per kg.,"
+   },
+   "after": {
+    "mfn": "20% or Rs. 180 per kg., whichever is higher"
+   },
+   "source": "Annex 2A p.305"
+  },
+  {
+   "hs8": "57032100",
+   "before": {
+    "mfn": "20% or Rs. 70 per sq. 6932 57032100 Turf TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "20% or Rs. 70 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.316"
+  },
+  {
+   "hs8": "57032920",
+   "before": {
+    "mfn": "20% or Rs. 70 per sq."
+   },
+   "after": {
+    "mfn": "20% or Rs. 70 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.316"
+  },
+  {
+   "hs8": "57032990",
+   "before": {
+    "mfn": "20% or Rs. 70 per sq. 6935 57032990 Other TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "20% or Rs. 70 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.316"
+  },
+  {
+   "hs8": "57033100",
+   "before": {
+    "mfn": "20% or Rs. 55 per sq. 6936 57033100 Turf TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "20% or Rs. 55 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.316"
+  },
+  {
+   "hs8": "57033990",
+   "before": {
+    "mfn": "20% or Rs. 55 per sq. 6939 57033990 Others TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "20% or Rs. 55 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.316"
+  },
+  {
+   "hs8": "62012010",
+   "before": {
+    "mfn": "Rs. 385 per piece,"
+   },
+   "after": {
+    "mfn": "20% or Rs. 385 per piece, whichever is higher"
+   },
+   "source": "Annex 2A p.337"
+  },
+  {
+   "hs8": "62022010",
+   "before": {
+    "mfn": "Rs. 385 per piece,"
+   },
+   "after": {
+    "mfn": "20% or Rs. 385 per piece, whichever is higher"
+   },
+   "source": "Annex 2A p.337"
+  },
+  {
+   "hs8": "58021020",
+   "before": {
+    "mfn": "10% or Rs. 60 per sq. 6984 58021020 Bleached TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "10% or Rs. 60 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.319"
+  },
+  {
+   "hs8": "58021030",
+   "before": {
+    "mfn": "10% or Rs. 60 per sq. 6985 58021030 Piece Dyed TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "10% or Rs. 60 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.319"
+  },
+  {
+   "hs8": "58021040",
+   "before": {
+    "mfn": "10% or Rs. 60 per sq. 6986 58021040 Yarn Dyed TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "10% or Rs. 60 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.319"
+  },
+  {
+   "hs8": "58021050",
+   "before": {
+    "mfn": "10% or Rs. 60 per sq. 6987 58021050 Printed TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "10% or Rs. 60 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.319"
+  },
+  {
+   "hs8": "58021060",
+   "before": {
+    "mfn": "10% or Rs. 60 per sq. 6988 58021060 Of Handloom TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "10% or Rs. 60 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.319"
+  },
+  {
+   "hs8": "58021090",
+   "before": {
+    "mfn": "10% or Rs. 60 per sq. 6989 58021090 Other TEI metre whichever is higher"
+   },
+   "after": {
+    "mfn": "10% or Rs. 60 per sq. metre, whichever is higher"
+   },
+   "source": "Annex 2A p.319"
+  }
+ ],
+ "oman_customs_removed": {
+  "480525480524": "chapter-note text, not a tariff line (p.149)",
+  "711019711011": "chapter-note text (p.202)",
+  "880624880621": "chapter-note text (p.287)",
+  "293629990000": "heading only; its lines 29362999 09 01/02 are kept (p.97)",
+  "293690000000": "heading only; lines 29369000 09 01/02 kept (p.97)",
+  "846229000000": "heading only; lines 84622900 00 01 / 99 99 kept (p.252)"
+ },
+ "oman_customs_filled": {
+  "670100900001": "5%, IND A (rate printed on the next line, p.192)",
+  "670100900002": "5%, IND A (p.192)",
+  "670419000003": "5%, IND A (p.192)",
+  "890790000001": "0%, IND A (p.290)",
+  "890790000005": "0%, IND A (p.290)",
+  "890790000007": "0%, IND A (p.290)",
+  "852910000000": "\"0\" written as 0% (p.270)",
+  "811241009999": "rate not printed in the tariff, IND A (p.229)",
+  "450390490000": "rate not printed in the tariff (p.145)",
+  "240220000000": "specific duty, see tariff (p.53)",
+  "847150000000": "rule of origin was missing: Chapter 84 rule CTH + VA 40%, as for the other 8471 lines (Annex 3B)"
+ },
+ "rules_annex_3B": {
+  "Chapter 33": "OCR noise removed from the description",
+  "7103": "OCR noise removed",
+  "ex 711319": "OCR noise removed",
+  "order": "rules sorted by chapter"
+ },
+ "india_descriptions": "549 descriptions had a literal \"<Br>\" from the PDF; replaced by a dash",
+ "header_words": "\"DESCRIPTION DUTY RATE\" (PDF column headings) removed from the start of 70 Oman descriptions and the India lines that borrow them"
+}
