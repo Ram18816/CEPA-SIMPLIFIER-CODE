@@ -1,0 +1,2005 @@
+{
+"sectors": [
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Accounting and book-keeping (excluding auditing)",
+"cpc": "CPC 862**",
+"ownership": "No commitment for setting up in India (Mode 3 unbound)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees); professional indemnity insurance from home country required"
+},
+"conditions": [
+"Auditing is excluded.",
+"Using the title 'Chartered Accountant' or 'Cost Accountant' needs registration with the Indian professional body under a reciprocity scheme."
+],
+"page": 7,
+"keywords": "ca chartered accountant bookkeeping accounts cost accountant finance",
+"id": 0
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Architectural services",
+"cpc": "CPC 8671",
+"ownership": "Partnership firm of architects only",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None, but only as a partnership firm constituted by architects",
+"4": "Only for a consultant/designer on a specific project with Central Government permission, or a registered 'Architect' under reciprocity"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Use of the title 'Architect' requires registration with the Indian professional body under reciprocity."
+],
+"page": 8,
+"keywords": "architect design building",
+"id": 1
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Engineering services",
+"cpc": "CPC 8672",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 8,
+"keywords": "engineer engineering consultancy design",
+"id": 2
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Integrated engineering services",
+"cpc": "CPC 8673",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 8,
+"keywords": "engineering epc turnkey",
+"id": 3
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Urban planning and landscape architecture",
+"cpc": "CPC 8674",
+"ownership": "Partnership firm of architects only",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None, but only as a partnership firm constituted by architects",
+"4": "Only project consultants with Central Government permission, or registered architects under reciprocity"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Use of the title 'Architect' requires registration under reciprocity."
+],
+"page": 9,
+"keywords": "urban planning landscape",
+"id": 4
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Medical and dental services",
+"cpc": "CPC 9312",
+"ownership": "Allowed if latest treatment technology is brought in",
+"ma": {
+"1": "Only provider-to-provider between established medical institutions (second opinion, research)",
+"2": "None",
+"3": "Allowed on condition that the latest technology for treatment is brought in",
+"4": "Only for charitable purposes, with permission of relevant authorities"
+},
+"nt": {
+"1": "Unbound except as in market access",
+"2": "None",
+"3": "Foreign-qualified professionals may practise medicine for charitable purposes, and dentistry for teaching and research, with permission",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 9,
+"keywords": "doctor dentist medical clinic physician healthcare",
+"id": 5
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Veterinary services",
+"cpc": "CPC 932",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 10,
+"keywords": "vet veterinary animal",
+"id": 6
+},
+{
+"market": "india",
+"section": "Professional services",
+"sector": "Midwives, nurses, physiotherapists, paramedical",
+"cpc": "CPC 93191",
+"ownership": "Allowed if latest treatment technology is brought in",
+"ma": {
+"1": "Only provider-to-provider between established medical institutions",
+"2": "None",
+"3": "None, subject to bringing in the latest treatment technology",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound except as in market access",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 10,
+"keywords": "nurse nursing physiotherapy paramedic midwife",
+"id": 7
+},
+{
+"market": "india",
+"section": "Computer services",
+"sector": "Computer and related services",
+"cpc": "CPC 841-845, 849",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 10,
+"keywords": "it software computer data processing programming tech digital",
+"id": 8
+},
+{
+"market": "india",
+"section": "Research and development",
+"sector": "R&D in natural sciences and engineering/technology",
+"cpc": "CPC 85101, 85103",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Excludes atomic energy and accessing Indian biological resources for R&D."
+],
+"page": 11,
+"keywords": "research r&d science technology lab",
+"id": 9
+},
+{
+"market": "india",
+"section": "Research and development",
+"sector": "R&D in agricultural sciences",
+"cpc": "CPC 85104",
+"ownership": "No commitment for setting up in India",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 11,
+"keywords": "agriculture research",
+"id": 10
+},
+{
+"market": "india",
+"section": "Research and development",
+"sector": "R&D in social sciences and humanities (excluding law)",
+"cpc": "CPC 852**",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 12,
+"keywords": "social science research economics",
+"id": 11
+},
+{
+"market": "india",
+"section": "Research and development",
+"sector": "Interdisciplinary R&D",
+"cpc": "CPC 853",
+"ownership": "No commitment for setting up in India",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 12,
+"keywords": "research interdisciplinary",
+"id": 12
+},
+{
+"market": "india",
+"section": "Real estate",
+"sector": "Real estate consultancy (fee or contract basis only)",
+"cpc": "CPC 822**",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Covers consultancy only, not real estate business."
+],
+"page": 12,
+"keywords": "property real estate consultancy",
+"id": 13
+},
+{
+"market": "india",
+"section": "Rental and leasing",
+"sector": "Leasing of ships or aircraft without operators",
+"cpc": "CPC 83103, 83104",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "Minimum capitalisation norms apply",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Ship leasing excludes actual international transport of cargo."
+],
+"page": 12,
+"keywords": "leasing ship aircraft rental",
+"id": 14
+},
+{
+"market": "india",
+"section": "Rental and leasing",
+"sector": "Leasing of other transport equipment, machinery, household goods",
+"cpc": "CPC 83101-83102, 83105-83109, 832",
+"ownership": "No limit for presence; cross-border not committed",
+"ma": {
+"1": "Unbound",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "None",
+"3": "Minimum capitalisation norms apply",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 12,
+"keywords": "equipment rental machinery leasing",
+"id": 15
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Advertising services",
+"cpc": "CPC 87110, 87120",
+"ownership": "Allowed; management must be resident in India",
+"ma": {
+"1": "Foreign channels and print media must seek advertising through Indian entities",
+"2": "None",
+"3": "None except as in national treatment",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Majority of content to be created locally by Indian nationals",
+"2": "None",
+"3": "Persons controlling management must be resident in India",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 13,
+"keywords": "advertising marketing media ads",
+"id": 16
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Management consulting (excluding legal)",
+"cpc": "CPC 865**, 86601",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 14,
+"keywords": "management consulting consultancy strategy business advisory",
+"id": 17
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Technical testing and analysis",
+"cpc": "CPC 8676",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 14,
+"keywords": "testing inspection lab certification",
+"id": 18
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Services incidental to fishing, mining, energy distribution consultancy",
+"cpc": "CPC 882, 883, 5115, 887**",
+"ownership": "Allowed, subject to state and local laws",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None, subject to state and local laws",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Energy distribution covers consultancy on electricity transmission and distribution only."
+],
+"page": 14,
+"keywords": "mining oilfield fishing energy electricity power",
+"id": 19
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Placement and supply of personnel",
+"cpc": "CPC 872",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 15,
+"keywords": "recruitment manpower staffing hr placement",
+"id": 20
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Scientific and technical consulting (excluding map making)",
+"cpc": "CPC 8675**",
+"ownership": "No commitment for setting up in India",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 15,
+"keywords": "surveying geology technical consulting",
+"id": 21
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Maintenance and repair of equipment, building cleaning, packaging, photography, convention, duplicating",
+"cpc": "CPC 633, 874, 875**, 876, 87909, 87904",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Photography excludes aerial and satellite photography."
+],
+"page": 15,
+"keywords": "repair maintenance cleaning packaging photography events conference",
+"id": 22
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Specialty design",
+"cpc": "CPC 87907**",
+"ownership": "Partnership firm of architects only",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Only as a partnership firm constituted by architects",
+"4": "Project consultants with Central Government permission, or registered architects"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 16,
+"keywords": "interior design specialty design",
+"id": 23
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Translation and interpretation",
+"cpc": "CPC 87905",
+"ownership": "Commercial presence allowed; cross-border not committed",
+"ma": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 17,
+"keywords": "translation interpreter language",
+"id": 24
+},
+{
+"market": "india",
+"section": "Other business services",
+"sector": "Call centres and telephone-based support",
+"cpc": "CPC 85931, 85939",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 17,
+"keywords": "call centre bpo telemarketing customer support",
+"id": 25
+},
+{
+"market": "india",
+"section": "Telecommunications",
+"sector": "Basic telecom: voice, mobile, data, leased circuits, internet",
+"cpc": "CPC 7521-7523**",
+"ownership": "Foreign investment up to 74% (government approval above 49%)",
+"ma": {
+"1": "Unbound",
+"2": "None",
+"3": "Indian company with licence; foreign investment up to 74%, approval needed above 49%; number of licences may be limited (min. two per area); no resale",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "None",
+"3": "Security and technical heads must be resident Indian citizens; majority of directors Indian; foreign CEO/CFO/MD and foreign technical staff need security clearance",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Excludes broadcasting."
+],
+"page": 18,
+"keywords": "telecom mobile internet isp telephone network",
+"id": 26
+},
+{
+"market": "india",
+"section": "Telecommunications",
+"sector": "Value-added: e-mail, voice mail, online databases, EDI, data processing",
+"cpc": "CPC 7523, 843**",
+"ownership": "Foreign investment up to 74% (government approval above 49%)",
+"ma": {
+"1": "None, but only through commercial arrangements with licensed telecom providers",
+"2": "None",
+"3": "Indian licensed company; foreign investment up to 74%, approval above 49%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 19,
+"keywords": "email data online information edi",
+"id": 27
+},
+{
+"market": "india",
+"section": "Audiovisual",
+"sector": "Film and video production and distribution",
+"cpc": "CPC 96112, 96113",
+"ownership": "Allowed; film imports capped",
+"ma": {
+"1": "Unbound",
+"2": "Unbound (technical feasibility)",
+"3": "None, but import of titles limited to 100 per year",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 19,
+"keywords": "film movie video production cinema media",
+"id": 28
+},
+{
+"market": "india",
+"section": "Audiovisual",
+"sector": "Sound recording and post-production (editing, animation, VFX, subtitling)",
+"cpc": "CPC Ver.2 9611, 9613",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 20,
+"keywords": "animation vfx editing sound music post production",
+"id": 29
+},
+{
+"market": "india",
+"section": "Construction",
+"sector": "Construction and related engineering (buildings, civil, installation, finishing)",
+"cpc": "CPC 511-518",
+"ownership": "Allowed, subject to state/local laws",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None, except: farm house construction prohibited; petroleum-sector construction subject to economic needs test; state/local laws apply",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "FDI policy and FEMA rules apply, incl. 3-year lock-in on repatriating each tranche of FDI (except hotels, resorts, hospitals, SEZs, educational institutions, old-age homes, NRI investment); land-use and building by-laws apply",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 21,
+"keywords": "construction contractor building civil engineering infrastructure",
+"id": 30
+},
+{
+"market": "india",
+"section": "Distribution",
+"sector": "Commission agents and wholesale trade (excluding e-commerce, live animals)",
+"cpc": "CPC 621**, 622**",
+"ownership": "Allowed with RBI/Government approval",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None, subject to RBI/Government approval, FEMA and state/local laws",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "As in market access",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Wholesale and agency excludes beverages, tobacco and live animals."
+],
+"page": 22,
+"keywords": "wholesale trading distribution import export agent dealer",
+"id": 31
+},
+{
+"market": "india",
+"section": "Distribution",
+"sector": "Single-brand retail and its franchising",
+"cpc": "CPC (retail)",
+"ownership": "Foreign investment up to 51% (retail)",
+"ma": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Retail: up to 51% under FDI policy and FEMA; franchising subject to RBI approval",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Excludes petroleum products, natural gas, tobacco and liquor."
+],
+"page": 23,
+"keywords": "retail shop store brand franchise",
+"id": 32
+},
+{
+"market": "india",
+"section": "Education",
+"sector": "Higher education",
+"cpc": "CPC 923",
+"ownership": "Allowed; fees can be fixed by the authority",
+"ma": {
+"1": "None, subject to approval for programmes leading to recognised degrees/diplomas",
+"2": "None",
+"3": "None, but fees may be fixed by an appropriate authority (no capitation fees or profiteering); state regulations apply",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "Subject to relevant laws",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 25,
+"keywords": "university college higher education degree campus",
+"id": 33
+},
+{
+"market": "india",
+"section": "Environmental",
+"sector": "Refuse disposal and sanitation",
+"cpc": "CPC 9402, 9403",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Excludes services by public utilities and government."
+],
+"page": 25,
+"keywords": "waste garbage sanitation environment",
+"id": 34
+},
+{
+"market": "india",
+"section": "Financial services",
+"sector": "Life, non-life insurance and reinsurance",
+"cpc": "GATS 5(a)(i)-(ii)",
+"ownership": "Foreign investment up to 49%",
+"ma": {
+"1": "Unbound (non-life: freight insurance can be bought from insurers outside India, such as in Oman, as the contract says)",
+"2": "Unbound",
+"3": "Indian company with foreign investment up to 49%; minimum capital norms",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Unbound",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Reinsurance abroad only for risk left after obligatory placements with Indian insurers.",
+"All subject to IRDAI rules."
+],
+"page": 26,
+"keywords": "insurance life general reinsurance insurer",
+"id": 35
+},
+{
+"market": "india",
+"section": "Financial services",
+"sector": "Insurance auxiliary: consultancy, actuarial, risk assessment",
+"cpc": "GATS 5(a)(iv)",
+"ownership": "Foreign investment up to 51% (actuarial: partnerships)",
+"ma": {
+"1": "None",
+"2": "Unbound",
+"3": "Indian company with foreign investment up to 51%; actuarial services through partnerships approved by the Institute of Actuaries of India",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None except certification and residency for actuaries",
+"2": "None",
+"3": "Residency of key managers, repatriation and disclosure rules apply",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Reinsurance brokers must register with IRDAI; no representative offices for intermediaries."
+],
+"page": 28,
+"keywords": "actuarial insurance broker risk",
+"id": 36
+},
+{
+"market": "india",
+"section": "Financial services",
+"sector": "Banking: deposits, lending, payments, guarantees, money market and forex trading",
+"cpc": "GATS 5(a)(v)-(x)",
+"ownership": "Foreign bank branch, wholly owned subsidiary, or up to 49% in a private bank",
+"ma": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Branch (GATS numerical limits), wholly owned subsidiary, or up to 49% in an Indian private bank; RBI approval, reciprocity and economic needs tests; licences may be refused above 15% foreign share of banking assets; securities broking JV up to 74%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Public sector surplus funds only in banks incorporated in India",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 28,
+"keywords": "bank banking loans deposits finance lending forex",
+"id": 37,
+"pages": "28-31"
+},
+{
+"market": "india",
+"section": "Financial services",
+"sector": "Factoring, venture capital, financial leasing, underwriting, asset management, financial advice",
+"cpc": "GATS 5(a)(vii), (xi), (xiii), (xvi)",
+"ownership": "Through a company incorporated in India",
+"ma": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Incorporation in India; minimum capital and RBI/SEBI rules; venture capital only for SEBI-registered foreign VC investors",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "As in market access",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 31,
+"keywords": "asset management fund venture capital leasing advisory investment",
+"id": 38
+},
+{
+"market": "india",
+"section": "Financial services",
+"sector": "Financial information and data processing",
+"cpc": "GATS 5(a)(xv)",
+"ownership": "Allowed; data laws apply",
+"ma": {
+"1": "None, subject to Indian data laws (transfer, storage, processing)",
+"2": "Same",
+"3": "Same",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 33,
+"keywords": "fintech data financial information",
+"id": 39
+},
+{
+"market": "india",
+"section": "Financial services",
+"sector": "Payment systems (QR merchant payments, instant transfers)",
+"cpc": "GATS 5(a)(xvii)",
+"ownership": "Cross-border link on reciprocal basis",
+"ma": {
+"1": "Reciprocal access to each other's payment infrastructure for QR merchant payments and instant fund transfers",
+"2": "Unbound",
+"3": "Unbound",
+"4": "Unbound"
+},
+"nt": {
+"1": "Unbound",
+"2": "Unbound",
+"3": "Unbound",
+"4": "Unbound"
+},
+"conditions": [
+"Basis for UPI-type linkages between the two countries."
+],
+"page": 33,
+"keywords": "payments upi qr remittance transfer fintech",
+"id": 40
+},
+{
+"market": "india",
+"section": "Health",
+"sector": "Hospital services",
+"cpc": "CPC 9311",
+"ownership": "Allowed if latest treatment technology is brought in",
+"ma": {
+"1": "Only provider-to-provider between established medical institutions",
+"2": "None",
+"3": "None, provided the latest treatment technology is brought in",
+"4": "Horizontal section; none for charitable purposes"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 34,
+"keywords": "hospital healthcare medical",
+"id": 41
+},
+{
+"market": "india",
+"section": "Tourism",
+"sector": "Hotels, lodging, travel agencies and tour operators",
+"cpc": "CPC 641-643, 7471",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 34,
+"keywords": "hotel tourism travel agency tour",
+"id": 42
+},
+{
+"market": "india",
+"section": "Tourism",
+"sector": "Tourist guides",
+"cpc": "CPC 7472",
+"ownership": "Ceiling of 500 guides",
+"ma": {
+"1": "Unbound",
+"2": "None",
+"3": "Numerical ceiling of 500 tourist guides",
+"4": "Ceiling of 500 guides; others as horizontal section"
+},
+"nt": {
+"1": "Unbound",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 34,
+"keywords": "tour guide",
+"id": 43
+},
+{
+"market": "india",
+"section": "Recreation",
+"sector": "Entertainment, libraries and archives, sporting services",
+"cpc": "CPC 9619**, 96311, 96312**, 964**",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "Entertainment: unbound; others none",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees); sporting subject to reciprocity"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Sporting excludes lottery, gambling and betting."
+],
+"page": 35,
+"keywords": "entertainment sports events theatre library",
+"id": 44
+},
+{
+"market": "india",
+"section": "Transport",
+"sector": "International maritime transport (freight and passengers)",
+"cpc": "Maritime",
+"ownership": "Indian-flag operation needs an Indian company",
+"ma": {
+"1": "None, but preference to Indian-flag vessels for government cargo; LNG unbound; passengers on reciprocity",
+"2": "None",
+"3": "Indian-registered company to operate an Indian-flag ship; other forms unbound",
+"4": "Unbound for crews and key shore personnel"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Cabotage (India coastal shipping) is excluded."
+],
+"page": 35,
+"keywords": "shipping maritime freight vessel",
+"id": 45
+},
+{
+"market": "india",
+"section": "Transport",
+"sector": "Maritime auxiliary: cargo handling, storage, container depots, agency, freight forwarding, ship repair, ship broking",
+"cpc": "Maritime auxiliary",
+"ownership": "Through a company registered in India",
+"ma": {
+"1": "Cargo handling, storage, depots: unbound; agency, forwarding, repair: none",
+"2": "None",
+"3": "None, through a company registered in India with principal place of business in India",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Customs clearance: commercial presence unbound."
+],
+"page": 37,
+"keywords": "logistics freight forwarding port cargo warehouse customs clearing shipping agency",
+"id": 46
+},
+{
+"market": "india",
+"section": "Transport",
+"sector": "Aircraft repair and maintenance",
+"cpc": "Air transport",
+"ownership": "No limit (100%)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Excludes line maintenance."
+],
+"page": 39,
+"keywords": "aircraft mro aviation maintenance",
+"id": 47
+},
+{
+"market": "oman",
+"section": "Professional services",
+"sector": "Legal services (home, third-country and international law consulting only)",
+"cpc": "Part of CPC 861",
+"ownership": "Foreign equity up to 70%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 70%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Omani law practice not covered."
+],
+"page": 7,
+"keywords": "lawyer legal law firm advocate",
+"id": 48
+},
+{
+"market": "oman",
+"section": "Professional services",
+"sector": "Accounting, auditing and book-keeping",
+"cpc": "CPC 8621, 8622",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Professionals in this sector qualify for 180-day stays (horizontal section)."
+],
+"page": 7,
+"keywords": "ca chartered accountant audit auditing bookkeeping accounts",
+"id": 49
+},
+{
+"market": "oman",
+"section": "Professional services",
+"sector": "Taxation services",
+"cpc": "CPC 8630",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Professionals qualify for 180-day stays."
+],
+"page": 7,
+"keywords": "tax vat taxation advisory",
+"id": 50
+},
+{
+"market": "oman",
+"section": "Professional services",
+"sector": "Architecture, engineering, integrated engineering, urban planning",
+"cpc": "CPC 8671-8674",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Professionals qualify for 180-day stays."
+],
+"page": 7,
+"keywords": "architect engineer engineering design urban planning",
+"id": 51
+},
+{
+"market": "oman",
+"section": "Professional services",
+"sector": "Medical, dental, veterinary, nurses, midwives, physiotherapists",
+"cpc": "CPC 9312, 93201, 93191",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Professionals qualify for 180-day stays."
+],
+"page": 7,
+"keywords": "doctor dentist nurse vet medical clinic physiotherapy healthcare",
+"id": 52
+},
+{
+"market": "oman",
+"section": "Computer services",
+"sector": "Computer and related services",
+"cpc": "CPC 841-845, 849",
+"ownership": "Foreign equity up to 100% (wholly foreign-owned subsidiary allowed)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%; wholly foreign-owned subsidiaries permitted",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Professionals qualify for 180-day stays."
+],
+"page": 8,
+"keywords": "it software computer data processing programming tech digital",
+"id": 53
+},
+{
+"market": "oman",
+"section": "Research and development",
+"sector": "Research and development services",
+"cpc": "CPC 851-853",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 8,
+"keywords": "research r&d science lab",
+"id": 54
+},
+{
+"market": "oman",
+"section": "Real estate",
+"sector": "Real estate involving own or leased property",
+"cpc": "CPC 821",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Real estate brokerage only by Omani nationals and Omani-owned enterprises.",
+"Foreigners may own real estate only in designated tourist areas; 50-year renewable leases for business premises (horizontal)."
+],
+"page": 8,
+"keywords": "property real estate developer broker",
+"id": 55
+},
+{
+"market": "oman",
+"section": "Rental and leasing",
+"sector": "Leasing without operators: ships, aircraft, transport equipment, machinery",
+"cpc": "CPC 831-832",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 9,
+"keywords": "equipment rental leasing machinery",
+"id": 56
+},
+{
+"market": "oman",
+"section": "Other business services",
+"sector": "Advertising, market research, management consulting and related services",
+"cpc": "CPC 871, 86401, 865, 866",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Management consulting professionals qualify for 180-day stays (excluding legal consultancy)."
+],
+"page": 9,
+"keywords": "advertising marketing market research management consulting consultancy strategy",
+"id": 57
+},
+{
+"market": "oman",
+"section": "Other business services",
+"sector": "Technical testing; services incidental to agriculture, fishing, mining incl. oilfield drilling, manufacturing, energy distribution",
+"cpc": "CPC 8675, 8676, 881, 882, 883, 5115, 884, 885, 887",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 10,
+"keywords": "oilfield drilling mining testing inspection energy manufacturing agriculture fishing",
+"id": 58
+},
+{
+"market": "oman",
+"section": "Other business services",
+"sector": "Maintenance and repair of equipment, building cleaning, packaging, convention, specialty design",
+"cpc": "CPC 633, 8861-8866, 874, 876, 87909, 87907",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Repair excludes ships, aircraft and other transport equipment."
+],
+"page": 10,
+"keywords": "repair maintenance cleaning packaging events conference interior design",
+"id": 59
+},
+{
+"market": "oman",
+"section": "Other business services",
+"sector": "Mailing lists, trade fairs and exhibitions, call centres",
+"cpc": "CPC 1.1 8595, 8597, 85931, 85939",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 11,
+"keywords": "exhibition trade fair call centre bpo telemarketing",
+"id": 60
+},
+{
+"market": "oman",
+"section": "Communication",
+"sector": "Courier services",
+"cpc": "CPC 7512",
+"ownership": "Foreign equity up to 100% (wholly foreign-owned allowed)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%; wholly foreign-owned subsidiaries permitted",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 12,
+"keywords": "courier parcel express delivery",
+"id": 61
+},
+{
+"market": "oman",
+"section": "Telecommunications",
+"sector": "Telecom: voice, mobile, data, internet, leased circuits, value-added",
+"cpc": "Basic and value-added telecom",
+"ownership": "Foreign equity up to 70%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 70% (schedule also mentions wholly foreign-owned subsidiaries)",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Scheduled under GATS basic telecom notes; spectrum availability may limit licences."
+],
+"page": 12,
+"keywords": "telecom mobile internet isp telephone network data",
+"id": 62
+},
+{
+"market": "oman",
+"section": "Audiovisual",
+"sector": "Film distribution, sound recording, cinemas, post-production",
+"cpc": "CPC 9611, 9612, Ver.2 9613",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 15,
+"keywords": "film movie cinema media animation music",
+"id": 63
+},
+{
+"market": "oman",
+"section": "Construction",
+"sector": "Construction and related engineering",
+"cpc": "CPC 511-518",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Construction professionals qualify for 180-day stays."
+],
+"page": 15,
+"keywords": "construction contractor building civil engineering infrastructure",
+"id": 64
+},
+{
+"market": "oman",
+"section": "Distribution",
+"sector": "Commission agents, wholesale, retail and franchising",
+"cpc": "CPC 621, 622, 631-632, 6111, 6113, 6121, 8929",
+"ownership": "Foreign equity up to 70%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 70%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 16,
+"keywords": "retail wholesale trading distribution shop store franchise agent dealer",
+"id": 65
+},
+{
+"market": "oman",
+"section": "Education",
+"sector": "Primary, secondary, higher, adult and other education",
+"cpc": "CPC 921-924, 929",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Education professionals qualify for 180-day stays."
+],
+"page": 16,
+"keywords": "school university college education training teacher",
+"id": 66
+},
+{
+"market": "oman",
+"section": "Environmental",
+"sector": "Sewage, refuse, sanitation, exhaust cleaning, noise, nature protection",
+"cpc": "CPC 9401-9409",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 17,
+"keywords": "waste sewage environment sanitation",
+"id": 67
+},
+{
+"market": "oman",
+"section": "Financial services",
+"sector": "Insurance (life, non-life, reinsurance), intermediation and auxiliary",
+"cpc": "CPC 812, 8140",
+"ownership": "Foreign equity up to 100% (subsidiaries and branches)",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%; wholly foreign-owned subsidiaries and branches permitted",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 17,
+"keywords": "insurance insurer broker reinsurance actuarial",
+"id": 68
+},
+{
+"market": "oman",
+"section": "Financial services",
+"sector": "Banking and other financial services",
+"cpc": "CPC 811-813",
+"ownership": "Foreign equity up to 70%",
+"ma": {
+"1": "None for financial information and advisory; unbound for other services",
+"2": "None",
+"3": "Foreign equity up to 70%; subsidiaries and branches permitted; single holding in a local bank capped at 35%; max four branches in Muscat per bank",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None for information and advisory; unbound for others",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 18,
+"keywords": "bank banking loans finance asset management brokerage forex payments",
+"id": 69
+},
+{
+"market": "oman",
+"section": "Health",
+"sector": "Hospital services",
+"cpc": "CPC 9311",
+"ownership": "Foreign equity up to 100% only for hospitals over 50 beds",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100% only for hospitals of more than 50 beds",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 21,
+"keywords": "hospital healthcare medical",
+"id": 70
+},
+{
+"market": "oman",
+"section": "Health",
+"sector": "Other human health and social services",
+"cpc": "CPC 9319, 933",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Not allowed: specialised rehabilitation centres, elderly homes, orphanages."
+],
+"page": 21,
+"keywords": "health clinic diagnostic social services",
+"id": 71
+},
+{
+"market": "oman",
+"section": "Tourism",
+"sector": "Hotels, restaurants, travel agencies and tour operators",
+"cpc": "CPC 641-642, 7471",
+"ownership": "Hotels and travel agencies 100%; restaurants 70%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%; restaurants up to 70%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 22,
+"keywords": "hotel restaurant tourism travel agency tour cafe",
+"id": 72
+},
+{
+"market": "oman",
+"section": "Recreation",
+"sector": "Entertainment, libraries, museums, sporting services",
+"cpc": "CPC 9619, 963, 964",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 22,
+"keywords": "entertainment sports events museum theatre",
+"id": 73
+},
+{
+"market": "oman",
+"section": "Transport",
+"sector": "Maritime transport: passengers, freight, supporting services, vessel repair",
+"cpc": "CPC 7211, 7212, 745, 8868",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"Port services (pilotage, towing, fuel, berths, repairs) available on non-discriminatory terms."
+],
+"page": 23,
+"keywords": "shipping maritime freight vessel port",
+"id": 74
+},
+{
+"market": "oman",
+"section": "Transport",
+"sector": "Aircraft repair, sale of air transport, computer reservation systems",
+"cpc": "CPC 8868, GATS air annex",
+"ownership": "Foreign equity up to 70%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 70%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 24,
+"keywords": "aviation aircraft mro airline ticketing",
+"id": 75
+},
+{
+"market": "oman",
+"section": "Transport",
+"sector": "Road transport: passengers, freight, truck rental with driver, repair",
+"cpc": "CPC 7121-7124, 6112, 8867, 744",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 24,
+"keywords": "trucking road transport bus logistics haulage",
+"id": 76
+},
+{
+"market": "oman",
+"section": "Transport",
+"sector": "Cargo handling, storage and warehousing, freight agency",
+"cpc": "CPC 741-749",
+"ownership": "Foreign equity up to 70%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 70%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [],
+"page": 25,
+"keywords": "logistics freight forwarding warehouse storage cargo",
+"id": 77
+},
+{
+"market": "oman",
+"section": "Other services",
+"sector": "Indian traditional medicine (including yoga)",
+"cpc": "Not elsewhere included",
+"ownership": "Foreign equity up to 100%",
+"ma": {
+"1": "None",
+"2": "None",
+"3": "Foreign equity up to 100%",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"nt": {
+"1": "None",
+"2": "None",
+"3": "None",
+"4": "Unbound except as in the horizontal section (business visitors / intra-corporate transferees)"
+},
+"conditions": [
+"A commitment rarely seen in any country's schedule."
+],
+"page": 25,
+"keywords": "ayurveda yoga traditional medicine wellness unani siddha homeopathy",
+"id": 78
+}
+],
+"mobility": {
+"india": {
+"title": "Omani people entering India (Annex 8A, horizontal section)",
+"page": 5,
+"categories": [
+{
+"name": "Business visitors",
+"stay": "90 days per visit",
+"who": "Omani business people visiting India to negotiate service contracts or sales of goods (no direct sales to the public), and Omani investors, their managers, specialists or advisers setting up an investment in India. They must show their nationality and must not be paid from a source in India.",
+"where": "All committed sectors"
+},
+{
+"name": "Intra-corporate transferees",
+"stay": "2 years or contract period, whichever is less",
+"who": "Managers, executives and specialists moved from an Omani company to its branch, subsidiary or affiliate in India.",
+"where": "Sectors where India lets Omani companies set up in India"
+}
+],
+"notes": [
+"India's list has no category for Omani contract workers or independent professionals.",
+"Omani accounting professionals working in India also need professional indemnity insurance taken out in Oman.",
+"Architects and doctors have sector-specific limits (see the sector)."
+]
+},
+"oman": {
+"title": "Indian people entering Oman (Annex 8B, horizontal section)",
+"page": 2,
+"categories": [
+{
+"name": "Business visitors",
+"stay": "90 days",
+"who": "Indian business people, not based in Oman, visiting Oman for business talks or to prepare setting up a business in Oman (no direct sales to the public).",
+"where": "All committed sectors"
+},
+{
+"name": "Intra-corporate transferees (managers, executives, specialists)",
+"stay": "2 years, renewable for 2 more (max 4 years)",
+"who": "Managers, executives and specialists moved from an Indian company to its branch or company in Oman; up to 50% of the Oman unit's staff, subject to Oman labour laws.",
+"where": "All committed sectors"
+},
+{
+"name": "Contractual service suppliers",
+"stay": "Up to 2 years, renewable for 2 more (max 4 years)",
+"who": "Employees of an Indian company that has no office in Oman but has a services contract with a business in Oman; they go to Oman to supply that service as professionals.",
+"where": "All committed sectors"
+},
+{
+"name": "Professionals",
+"stay": "180 days",
+"who": "Accounting, auditing, book-keeping; taxation; architecture; engineering; urban planning; medical, dental, veterinary, nursing and paramedical; computer services; R&D; management consulting; construction; education.",
+"where": "The listed sectors only"
+}
+],
+"notes": [
+"Indian companies may open a representative office in Oman in all sectors.",
+"In Oman, foreigners (including Indians) may own property only in designated tourist areas; service suppliers can get 50-year renewable leases."
+]
+},
+"procedure": [
+"Each country must publish its visa and work-permit categories, documents and procedures, and keep them up to date (Annex 8C, Art. 2).",
+"Applications, including renewals, must be processed expeditiously; applicants are told of missing information and of the outcome without undue delay (Art. 3).",
+"Processing fees must be reasonable and must not unduly delay trade in services (Art. 3.5)."
+]
+},
+"horizontal": {
+"india": [
+"Commercial presence normally means incorporating a company in India (joint venture or wholly owned subsidiary); liaison, branch or project offices allowed under FEMA.",
+"India's Consolidated FDI Policy 2020 and FEMA rules apply, but cannot be changed so as to cancel a CEPA commitment; sector caps in the schedule prevail.",
+"Public services (social security, public education, health, utilities, public transport) are not covered.",
+"Subsidies may be limited to Indian suppliers; national-security measures are reserved."
+],
+"oman": [
+"Indian companies may open a representative office in Oman in every listed sector.",
+"Foreign ownership caps are listed per sector (most are 100%; 70% for legal, telecom, distribution, banking, restaurants, aviation services and cargo handling).",
+"Income tax rate is the same for all business types (petroleum income taxed higher).",
+"Foreigners may own real estate only in designated tourist areas; 50-year renewable leases for business premises."
+]
+},
+"chapter8": [
+[
+"Only listed sectors are covered (Art. 8.7)",
+"Each country's commitments apply only to the sectors in its schedule (Annex 8A India, 8B Oman). A sector not listed is not covered."
+],
+[
+"Market access (Art. 8.3)",
+"In listed sectors, no quotas, caps on suppliers, transaction value, staff numbers, legal form or foreign equity beyond what the schedule states. 'None' means no limitation; 'Unbound' means no commitment."
+],
+[
+"National treatment (Art. 8.4)",
+"In listed sectors, suppliers of the other country are treated no less favourably than local ones, except for limitations written in the schedule."
+],
+[
+"Better deals with others (Art. 8.6)",
+"If either country later gives a third country better services access, it will consider a request to extend it under this CEPA."
+],
+[
+"Licensing and qualifications (Arts. 8.9-8.10)",
+"Licensing must be reasonable, objective and impartial. Each country will consider requests to recognise the other's education, experience, licences and certifications."
+],
+[
+"Payments and transfers (Art. 8.15)",
+"No restrictions on international payments for current transactions in committed sectors, except in a balance-of-payments crisis (Art. 8.16)."
+],
+[
+"Movement of people (Art. 8.18, Annex 8C)",
+"Governed by the GATS mobility annex plus Annex 8C: visa and work-permit rules must be published, applications processed quickly, fees reasonable. The two countries will negotiate social-security continuity for workers."
+],
+[
+"Cooperation (Art. 8.19)",
+"Both sides will pursue an audiovisual co-production agreement and work to reduce barriers in construction services."
+]
+]
+}
